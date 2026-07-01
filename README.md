@@ -97,19 +97,19 @@ Currently : Building AI agents that extend Salesforce into everyday business ope
 <tr>
 <td width="50%" valign="top">
 
-### 🎓 Graduate Student Assistant, Front Desk
+### 🎓 Graduate Student Assistant
 **Central Michigan University** · Mount Pleasant, MI · *Aug 2024 – May 2026*
 
-- Managed front-desk operations for **100+ students, faculty, and visitors daily** with **95% same-day** resolution
+- Managed front-desk operations for **150 students, faculty, and visitors daily** with **95% same-day** resolution
 - Automated weekly reporting with **Excel + Power BI dashboards**, cutting manual reporting time by **40%**
-- Maintained **99% record accuracy** across **5,000+ records** using Excel and SQL data-validation workflows
+- Maintained **99% record accuracy** across **1,000+ records** using Excel and SQL data-validation workflows
 - Tracked service KPIs to improve front-desk coverage efficiency by **25%**
 
 </td>
 <td width="50%" valign="top">
 
 ### 📊 Data Analytics Extern
-**Beats By Three** · Remote · *Dec 2025 – May 2026*
+**Extern** · Beats by Dre Program · Remote · *Dec 2025 – May 2026*
 
 - Built interactive **Power BI + Tableau** dashboards → **20% better** campaign targeting
 - Analyzed **1M+ rows** of sales & engagement data with **SQL + Python (Pandas, NumPy)**
@@ -222,7 +222,7 @@ Actively building Salesforce solutions and agentic AI tools that bring LLM autom
 | **M.S. Information Systems** | Central Michigan University | **3.85 / 4.0** | Aug 2024 – May 2026 |
 | **B.Tech Computer Science & Engineering** | Vidya Jyothi Institute of Technology, Hyderabad | — | 2020 – 2024 |
 
-*Coursework: Systems Analysis & Design · Project Management · Information Systems Project · Python Programming · R Programming*
+*Coursework: Database Management Systems · Data Visualization · Information Systems Project · Python Programming · R Programming*
 
 </div>
 
