@@ -9,7 +9,7 @@
 <br/>
 
 <!-- Contact Badges -->
-<a href="https://www.linkedin.com/in/rahulakula" target="_blank">
+<a href="https://www.linkedin.com/in/rahul-akula-0a0284310" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white&labelColor=0A66C2" height="28"/>
 </a>
 &nbsp;
@@ -236,7 +236,7 @@ Actively building Salesforce solutions and agentic AI tools that bring LLM autom
 
 <br/>
 
-<a href="https://www.linkedin.com/in/rahulakula">
+<a href="https://www.linkedin.com/in/rahul-akula-0a0284310">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
